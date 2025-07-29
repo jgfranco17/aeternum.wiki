@@ -29,3 +29,8 @@ Aeternum receives a JSON test specification through a REST API request. This spe
   ]
 }
 ```
+
+## Features Planned
+
+* Allow different HTTP methods
+* Rate limiting
