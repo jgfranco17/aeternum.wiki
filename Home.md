@@ -13,8 +13,8 @@ Aeternum is a Go-powered microservice for testing the behavior of any HTTP API. 
 Key features include:
 
 * ✅ Endpoint testing with expected status code verification
-* 🚦 Rate-limit simulation using concurrent workers
-* 📊 Built-in /metrics endpoint for Prometheus scraping
+* 🚦 JWT authentication
+* 📊 Built-in `/metrics` endpoint for Prometheus scraping
 
 ## How It Works
 
